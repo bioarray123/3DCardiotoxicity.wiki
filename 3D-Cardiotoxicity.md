@@ -1,0 +1,2 @@
+To overcome the weaknesses and limitations of current cell-based and animal-based testing, [3D Cardiotoxicity](https://acroscell.creative-bioarray.com/3d-cardiotoxicity.html) with the appropriate biophysical tissue architecture are generated for cardio-toxicity test in order to provide highly predictive and detailed information for the human in vivo study. Creative Bioarray offers the opportunity for highly predictable pre-clinical cardio-toxicity testing to help our customers to reduce both the cost and duration of bringing a new drug candidate to market.
+
